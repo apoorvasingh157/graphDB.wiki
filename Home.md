@@ -1,7 +1,3 @@
-Welcome to the graphDB wiki!
-
-Here are the list of all the functions that are present in the file graphDB.php
-
 # Getting started
 When you will start using graphDB for the first time you need to setup the tables in your MySQL database for the same. To do that initial work for you, we have created a function called `setupTables($conn)` which creates all the tables if they don't already exist in the database.
 
