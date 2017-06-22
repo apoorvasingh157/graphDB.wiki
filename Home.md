@@ -30,3 +30,10 @@ else {
 
 Here is the list of all functions present in this library.
 
+## setupTables($conn)
+This function creates all the tables required for storing graph data.
+
+**Parameters**
+* $conn - A mysqli connection object with the database already selected.
+**Returns**
+* A string "ok" if the tables were created successfully.
