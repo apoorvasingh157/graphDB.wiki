@@ -35,5 +35,7 @@ This function creates all the tables required for storing graph data.
 
 **Parameters**
 * $conn - A mysqli connection object with the database already selected.
+
 **Returns**
 * A string "ok" if the tables were created successfully.
+* In case of an error it returns an array of 
