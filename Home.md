@@ -48,7 +48,7 @@ Creates a new entity with the given name.
 * $name - Name of the entity
 
 **Returns**
-* A string "ok" if the tables were created successfully.
+* A string "ok" if the entity was created successfully.
 * In the case of an error it returns the error string.
 
 ## setLabelForEntity($conn,$id,$label)
@@ -60,7 +60,7 @@ Sets a label for an entity with given id and label parameters.
 * $label - Label of the entity
 
 **Returns**
-* A string "ok" if the tables were created successfully.
+* A string "ok" if the label for the entity was set successfully.
 * In the case of an error it returns the error string.
 
 ## setEntityProperty($conn,$id,$key,$value)
@@ -73,7 +73,7 @@ Set a key-value property of the entity using its ID.
 * $value - value of the entity for the given key
 
 **Returns**
-* A string "ok" if the tables were created successfully.
+* A string "ok" if the key-value property of the entity was set successfully.
 * In the case of an error it returns the error string.
 
 ## setEntityRelationLabel($conn,$e1_id,$e2_id,$label)
