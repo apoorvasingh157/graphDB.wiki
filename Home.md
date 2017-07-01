@@ -112,3 +112,40 @@ Gets the entity's label with ID
 * An array containing the labels of the entity. Eg. `["MEDICAL STORE","SHOP"]`. If it only contains a single label it will still return it in an array `["SHOP"]`
 * If nothing is found it returns an empty array i.e. `[]`
 * In case of an error it returns an empty array i.e. `[]`
+
+## getEntityName($conn,$id)
+Gets the entity's name with ID
+
+**Parameters**
+* $conn - A mysqli connection object with the database already selected.
+* $id- ID of the entity whose name you want.
+
+**Returns**
+* A string containing the name of the entity if everything went fine.
+* If nothing is found it returns an empty string
+* In case of an error it returns an empty string
+
+## getAllProperties($conn,$id)
+Get all the properties of the entity whose ID has been provided.
+
+**Parameters**
+* $conn - A mysqli connection object with the database already selected.
+* $id - ID of the entity whose name you want.
+
+**Returns**
+* An array containing the key-value properties of that entity if everything was ok. For eg. `{"estab":1997, "month_estab":"January","stock":5000}`
+* If nothing is found it returns an empty array
+* In case of an error it returns an empty array
+
+## getRelationProperty($conn,$e1_id,$e2_id)
+Gets the key-value properties of the realtionship between the two entities
+
+**Parameters**
+* $conn - A mysqli connection object with the database already selected.
+* $e1_id - ID of the first entity.
+* $e2_id - ID of the second entity.
+
+**Returns**
+* An array containing the key-value properties of the relationship between the given two entities if everything was ok. For eg. `{"sells_to":"True", "is Friend":"False"}`
+* If nothing is found it returns an empty array
+* In case of an error it returns an empty array
