@@ -3,13 +3,6 @@ When you will start using graphDB for the first time you need to setup the table
 
 Note that the time zone is set to Asia/Kolkata you can go ahead and change that whenever you want.
 
-```php
-require "graphDB.php";
-
-function setupTables($conn) {
-...
-}
-```
 
 This function sets up the required tables in the selected database. A mysqli connection object should be passed to the function with the database already selected. For example,
 
