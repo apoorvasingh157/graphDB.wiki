@@ -1,6 +1,8 @@
 # Getting started
 When you will start using graphDB for the first time you need to setup the tables in your MySQL database for the same. To do that initial work for you, we have created a function called `setupTables($conn)` which creates all the tables if they don't already exist in the database.
 
+Note that the time zone is set to Asia/Kolkata you can go ahead and change that whenever you want.
+
 ```php
 require "graphDB.php";
 
