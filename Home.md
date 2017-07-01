@@ -39,3 +39,14 @@ This function creates all the tables required for storing graph data.
 **Returns**
 * A string "ok" if the tables were created successfully.
 * In case of an error it returns an array which looks like `{"graphdb_entites":"error string", "graphdb_relations":error string", "graphdb_props":"error string"}`. For eg. If there an error in creating "graphdb_relations" table then the error string would look like `{"graphdb_entites":"","graphdb_realtions":"error string","graphdb_props":""}`.
+
+## createNewEntity($conn,$name)
+This function creates all the tables required for storing graph data.
+
+**Parameters**
+* $conn - A mysqli connection object with the database already selected.
+* $name - Name of the entity
+
+**Returns**
+* A string "ok" if the tables were created successfully.
+* In case of an error it returns the error string.
